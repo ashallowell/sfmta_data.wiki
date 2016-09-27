@@ -1,0 +1,4 @@
+New Flyer Connect (NFC) provides a feed directly from recently acquired (vintage 2013 or later) New Flyer Trolleys and Hybrid Motor Coaches. NFC data is currently provided via email to SFMTA, whereby it is added to a SQL database for limited use. This data is experimental and not available to the public. We are currently developing an API to automate some of this process, the first iteration of the API is expected to be in place for internal use only late fall 2016.
+
+## Dewirements
+Dewirements are a consistent problem for transit operations and maintenance of way's asset management team. Dewirements can be caused by operators, infrastructure changes, stop realignment, and overhead line wear and tear. The first look at dewirements aim to better understand the actual volume of dewirements, their location, and when possible, their cause.
